@@ -22,206 +22,369 @@
 .assets-retain span{padding:.65cqw .6cqw;background:#18181c;font-size:.78cqw}
 @media (prefers-reduced-motion:reduce){.cover-photo{animation:none}.slide,.slide.active,.footer-fill,.notes-panel{transition:none}}
 .live-preview{transform:none;height:35cqw;display:block;background:#fff}.live-preview iframe{width:100%;height:100%;border:0;display:block}
+
+/* Strategy revision layouts */
+.benchmark-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.1cqw;margin-top:1.2cqw;border-top:1px solid #17171a35;padding-top:1.15cqw}
+.benchmark-column{border-left:1px solid #17171a38;padding-left:1.1cqw;display:flex;flex-direction:column;align-items:flex-start;gap:.42cqw}
+.benchmark-column:first-child{border-left:0;padding-left:0}
+.benchmark-column>small{font-size:.82cqw;letter-spacing:.12em;font-weight:800;color:#9a1b2f}
+.benchmark-column h2{font-size:1.48cqw;line-height:1.12;margin:.25cqw 0;font-weight:700}
+.benchmark-column p{font-size:1.05cqw;line-height:1.35;margin:0;color:#464148}
+.benchmark-column strong{font-size:1.05cqw;margin-top:.3cqw}
+.benchmark-column a{font-size:.88cqw;color:#8c1427;text-underline-offset:2px;margin-top:.25cqw}
+.benchmark-detail{font-size:.96cqw!important}
+.benchmark-decision{display:grid;grid-template-columns:.8fr 2.2fr;gap:1cqw;align-items:start;border-top:1px solid #17171a35;margin-top:1cqw;padding-top:.85cqw;font-size:1.07cqw;line-height:1.35}
+.benchmark-decision b{color:#9a1b2f}
+.benchmark-decision span{color:#363239}
+.benchmark-grid+.benchmark-decision+.source-line{font-size:.75cqw;margin-top:.7cqw;color:#5d565d}
+.source-line a{color:inherit;text-underline-offset:2px}
+.offer-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:4cqw;align-items:center;height:72%;margin-top:.5cqw}
+.offer-figure{height:33cqw;max-height:66vh;margin:0;overflow:hidden;border:1px solid #ffffff25;background:#17171a;position:relative}
+.offer-figure img{width:100%;height:100%;object-fit:cover;object-position:center}
+.offer-figure figcaption{position:absolute;bottom:0;left:0;right:0;padding:.8cqw 1cqw;background:linear-gradient(transparent,#070709df);font-size:.9cqw;color:#fff}
+.offer-figure img.concept-fallback{object-fit:contain}
+.offer-copy{display:flex;flex-direction:column;gap:1cqw}
+.offer-name{font-family:'Baskerville','Iowan Old Style',Georgia,serif;font-size:2.7cqw;line-height:1.04;margin:0}
+.offer-name em{color:#e2cdd0}
+.offer-price{display:flex;align-items:baseline;gap:1cqw}
+.offer-price strong{font-size:2.6cqw;color:#f1d8db}
+.offer-price span{font-size:.98cqw;color:#cbc5c9}
+.offer-facts{display:grid;grid-template-columns:1fr 1fr;gap:.55cqw 1.2cqw;border-top:1px solid #ffffff35;border-bottom:1px solid #ffffff35;padding:.8cqw 0}
+.offer-facts>div{display:flex;flex-direction:column;gap:.25cqw}
+.offer-facts b{font-size:.87cqw;text-transform:uppercase;letter-spacing:.08em;color:#d5aeb4}
+.offer-facts span{font-size:1.05cqw;line-height:1.25}
+.offer-promise{font-size:1.08cqw;line-height:1.4;margin:0;color:#eee}
+.offer-promise b{color:#f0cdd2}
+.offer-copy .source-line{margin:0;font-size:.76cqw}
+.insight-statement{display:grid;grid-template-columns:.8fr 1.2fr;gap:1.2cqw;align-items:center;margin:.8cqw 0 1.1cqw;border-bottom:1px solid #ffffff30;padding:0 0 .8cqw}
+.insight-statement>div{display:flex;flex-direction:column;gap:.35cqw}
+.insight-statement>div b{font-size:1.45cqw}
+.insight-statement>div span,.insight-statement small{font-size:.88cqw;color:#c7c0c5}
+.insight-statement blockquote{font-family:'Baskerville',Georgia,serif;font-size:1.55cqw;margin:0;color:#f2dfe1}
+.insight-statement small{grid-column:1/-1}
+.journey-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw}
+.journey-stage{border-left:2px solid #d61030;padding-left:.85cqw;min-height:10cqw}
+.journey-stage small{font-size:.78cqw;letter-spacing:.12em;color:#eaa5af;font-weight:800}
+.journey-stage h2{font-size:1.3cqw;margin:.55cqw 0 .4cqw}
+.journey-stage p{font-size:1.02cqw;line-height:1.35;color:#d4cdd2;margin:.2cqw 0}
+.journey-stage>b{font-size:.85cqw;color:#fff}
+.journey-rule{display:grid;grid-template-columns:.72fr 2.28fr;gap:1cqw;border-top:1px solid #ffffff35;padding-top:.75cqw;margin-top:.7cqw;font-size:.98cqw;line-height:1.35}
+.journey-rule b{color:#edb8be}
+.goal-intro{font-size:1.15cqw;line-height:1.35;color:#d8d2d7;max-width:78cqw;margin:-.4cqw 0 1cqw}
+.forecast-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:2.5cqw;align-items:center}
+.forecast-budget{display:flex;flex-direction:column;border-right:1px solid #ffffff35;padding-right:2cqw}
+.forecast-budget small{font-size:.8cqw;letter-spacing:.13em;color:#efadb6;font-weight:800}
+.forecast-budget strong{font-family:'Baskerville',Georgia,serif;font-size:6.7cqw;line-height:1.05}
+.forecast-budget i{font-size:2.2cqw;font-style:normal}
+.forecast-budget span{font-size:.95cqw;color:#ccc4c8}
+.forecast-math{display:flex;flex-direction:column;gap:.65cqw}
+.forecast-math>div{display:grid;grid-template-columns:1.2fr 1fr;gap:1cqw;align-items:center;border-bottom:1px solid #ffffff30;padding:.45cqw 0}
+.forecast-math b{font-size:1.18cqw}
+.forecast-math span{font-size:1.1cqw;color:#f3d9dc}
+.forecast-caveat{display:grid;grid-template-columns:.72fr 2.28fr;gap:1cqw;border-top:1px solid #ffffff35;padding-top:.8cqw;margin-top:.9cqw;font-size:1.03cqw;line-height:1.35}
+.forecast-caveat b{color:#f0b6be}
+.campaign-meta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.2cqw;margin:.8cqw 0 1.2cqw}
+.campaign-meta>div{display:flex;flex-direction:column;gap:.4cqw;border-top:2px solid #d61030;padding-top:.55cqw}
+.campaign-meta b{font-size:.78cqw;letter-spacing:.12em;color:#e99ea8}
+.campaign-meta span{font-size:1.04cqw;line-height:1.35}
+.campaign-table,.barrier-table{display:flex;flex-direction:column}
+.campaign-row{display:grid;grid-template-columns:.85fr 1.5fr .9fr 1fr;gap:1cqw;align-items:center;border-top:1px solid #ffffff30;padding:.62cqw .2cqw;font-size:.96cqw;line-height:1.3}
+.campaign-row b{color:#f2d4d7;font-size:1cqw}
+.campaign-head{font-size:.76cqw;text-transform:uppercase;letter-spacing:.09em;color:#d8aeb4;border-top:1px solid #ffffff65}
+.s-dark .slide-content>.source-line{font-size:.78cqw;margin-top:.8cqw}
+.creative-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.3cqw;align-items:start;margin-top:.5cqw}
+.creative-figure{display:grid;grid-template-columns:.8fr 1.2fr;gap:1.2cqw;align-items:center;margin:0;min-width:0}
+.creative-figure img{width:100%;height:31cqw;max-height:58vh;object-fit:contain;background:#1c1b1f}
+.creative-figure figcaption{display:flex;flex-direction:column;gap:.75cqw}
+.creative-figure figcaption b{font-size:1.35cqw}
+.creative-figure figcaption span{font-size:1.03cqw;line-height:1.4;color:#d2ccd1}
+.creative-figure figcaption small{font-size:.9cqw;color:#efb8bf}
+.creative-note{display:grid;grid-template-columns:.6fr 2.4fr;gap:1cqw;border-top:1px solid #ffffff35;margin-top:.8cqw;padding-top:.7cqw;font-size:.96cqw;line-height:1.35}
+.creative-note b{color:#edb2bb}
+.conversion-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:3cqw;align-items:center;margin:1.5cqw 0}
+.conversion-base{display:flex;flex-direction:column;border-right:1px solid #ffffff35;padding-right:2cqw}
+.conversion-base strong{font:6.4cqw/1 'Baskerville',Georgia,serif}
+.conversion-base span{font-size:1.2cqw;margin-top:.65cqw}
+.conversion-base small{font-size:.9cqw;color:#c5bec2;margin-top:.3cqw}
+.conversion-targets{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}
+.conversion-targets>div{display:flex;flex-direction:column;gap:.55cqw;border-top:2px solid #d61030;padding-top:.7cqw}
+.conversion-targets b{font:4cqw/1 'Baskerville',Georgia,serif;color:#f1d5d8}
+.conversion-targets span{font-size:1.12cqw;line-height:1.35}
+.conversion-targets small{font-size:.82cqw;color:#c7c0c4}
+.conversion-caveat{display:grid;grid-template-columns:.7fr 2.3fr;gap:1cqw;border-top:1px solid #ffffff35;padding-top:.85cqw;font-size:1.04cqw;line-height:1.4}
+.conversion-caveat b{color:#f0b5bd}
+.barrier-row{display:grid;grid-template-columns:.9fr 1.35fr 1.1fr;gap:1.2cqw;align-items:center;border-top:1px solid #ffffff30;padding:.85cqw .2cqw;font-size:1.03cqw;line-height:1.35}
+.barrier-row>b{color:#f0d6d8}
+.barrier-head{font-size:.76cqw;text-transform:uppercase;letter-spacing:.1em;color:#dfa7af}
+.barrier-foot{font-size:.9cqw;color:#c8c0c5;margin-top:1cqw}
+.landing-demo-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:2.8cqw;align-items:center;height:82%}
+.landing-demo-copy .big{font-size:4.1cqw}
+.landing-demo-copy .lead{font-size:1.22cqw}
+.landing-demo-copy .demo-steps{margin:.6cqw 0 1cqw}
+.demo-disclosure{font-size:.9cqw;line-height:1.35;color:#e5c4c8;margin:.3cqw 0 .8cqw}
+.product-link{display:block;margin-top:.8cqw;font-size:.9cqw;color:#f4dadd;text-underline-offset:3px}
+.retention-layout{display:flex;flex-direction:column;gap:1.1cqw;margin:1.5cqw 0}
+.retention-path{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:1.1cqw;align-items:center}
+.retention-path.second{grid-template-columns:1fr auto 1fr auto 1fr auto 1fr}
+.retention-path>div{display:flex;flex-direction:column;border-top:2px solid #d61030;padding-top:.55cqw}
+.retention-path b{font:2.6cqw/1 'Baskerville',Georgia,serif;color:#f0d3d7}
+.retention-path span{font-size:.94cqw;line-height:1.3;margin-top:.35cqw}
+.retention-path i{font-size:1.4cqw;font-style:normal;color:#dd8792}
+.retention-warning{display:grid;grid-template-columns:.7fr 2.3fr;gap:1cqw;border-top:1px solid #ffffff35;padding-top:.8cqw;font-size:1.03cqw;line-height:1.4}
+.retention-warning b{color:#f0b6be}
+.retention-layout+.retention-warning+.source-line{font-size:.8cqw;margin-top:.6cqw}
+.crm-timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:1.3cqw;margin:2.2cqw 0 1.5cqw}
+.crm-step{border-top:2px solid #d61030;padding-top:.7cqw}
+.crm-step>small{font-size:1.25cqw;color:#f0bbc1;font-weight:800}
+.crm-step h2{font-size:1.25cqw;margin:.5cqw 0}
+.crm-step p{font-size:1cqw;line-height:1.4;color:#ddd6db;min-height:5cqw}
+.crm-step>b{font-size:.82cqw;line-height:1.3;color:#fff}
+.crm-rule{border-top:1px solid #ffffff35;padding-top:.85cqw;font-size:.98cqw;color:#d9d1d6}
+.retention-assets-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.35cqw;align-items:start;margin-top:.5cqw}
+.retention-assets-grid figure{margin:0;min-width:0}
+.retention-assets-grid img{width:100%;height:25cqw;max-height:47vh;object-fit:contain;background:#17171a}
+.retention-assets-grid figcaption{display:flex;flex-direction:column;gap:.35cqw;margin-top:.6cqw}
+.retention-assets-grid figcaption b{font-size:1.04cqw}
+.retention-assets-grid figcaption span{font-size:.82cqw;line-height:1.25;color:#cfc8cd}
+.asset-disclosure{font-size:.85cqw;color:#d8b3b9;margin-top:.8cqw}
+.ops-table{display:flex;flex-direction:column;margin-top:.9cqw}
+.ops-row{display:grid;grid-template-columns:.6fr 1.25fr 1.05fr 1.35fr;gap:1cqw;align-items:start;padding:.65cqw .2cqw;border-top:1px solid #ffffff32;font-size:.91cqw;line-height:1.3}
+.ops-row>b{font-size:1cqw;color:#f0d3d7}
+.ops-head{font-size:.74cqw;text-transform:uppercase;letter-spacing:.08em;color:#e1adb4}
+.ops-footer{display:flex;justify-content:space-between;gap:1cqw;border-top:1px solid #ffffff55;padding-top:.8cqw;margin-top:.75cqw;font-size:.85cqw;color:#ded7dc}
+.expected-flow{display:grid;grid-template-columns:repeat(6,1fr);gap:.8cqw;margin:1.2cqw 0 .9cqw}
+.expected-flow>div{display:flex;flex-direction:column;border-top:2px solid #d61030;padding-top:.55cqw}
+.expected-flow b{font:2.15cqw/1 'Baskerville',Georgia,serif;color:#f1d7da}
+.expected-flow span{font-size:.82cqw;line-height:1.25;margin-top:.4cqw;color:#f1eaec}
+.final-qualification{font-size:.9cqw;line-height:1.35;color:#ddd4d8;margin:.6cqw auto 1cqw;max-width:86cqw}
+.final-center .final-footer{font-size:.86cqw;letter-spacing:0;line-height:1.4;border-top:1px solid #ffffff45;padding-top:.8cqw}
+@media(max-aspect-ratio:1/1){
+  .benchmark-column p,.offer-facts span,.journey-stage p,.campaign-row,.barrier-row,.ops-row{font-size:max(.78cqw,10px)}
+}
+
 </style><script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script></head><body>
 <div class="screen"><main class="deck" role="application" aria-label="Présentation EXIST, navigation avec les flèches ou espace">
-<section class="slide s-cover" data-title="Ouverture" data-section="INTRODUCTION" data-duration="40" data-index="0" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="cover-photo" style="background-image:linear-gradient(90deg,#0b0a0c 5%,rgba(11,10,12,.9) 29%,rgba(11,10,12,.14) 63%),url('assets/hero-desktop.webp')"></div>
-
-<div class="cover-copy">
- <div class="eyebrow"><span></span>PROJET ACADÉMIQUE · SOUTENANCE MARKETING DIGITAL</div>
- <div class="display-label">UN PRODUIT.<br><em>TROIS OBJECTIFS.</em></div>
- <p class="cover-summary">Plan marketing digital pour le <strong>costume 3 pièces Slim-Fit</strong> — collection Cérémonie EXIST.</p>
- <div class="tags"><span class="pill ">ATTIRER</span><span class="pill ">CONVERTIR</span><span class="pill ">FIDÉLISER</span></div>
-</div><div class="cover-foot"><span>« Soyez le protagoniste de votre événement. »</span><span>20 MIN · FRANÇAIS</span></div>
-</div><template class="speaker-notes">Introduire la problématique : comment accompagner un jeune homme dans son choix d’un costume de cérémonie, depuis la découverte jusqu’à la relation après achat ? Présenter la campagne comme une proposition académique non officielle.</template>
-</section>
-<section class="slide s-dark" data-title="L’entreprise" data-section="CONTEXTE" data-duration="50" data-index="1" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="split" style="grid-template-columns:1.08fr .92fr"><div>
-<div class="eyebrow"><span></span>01 / L’ENTREPRISE</div>
-<h1 class="big">EXIST, <em>la mode masculine</em> tunisienne.</h1>
-<p class="lead">Une marque de prêt-à-porter masculin présente en ligne, avec des univers de style allant de la collection quotidienne à la catégorie <strong>Costume &amp; Cérémonie</strong>.</p>
-<div class="stat-strip"><div><b>01</b><span>Prêt-à-porter masculin</span></div><div><b>02</b><span>Costumes &amp; cérémonie</span></div><div><b>03</b><span>Chaussures &amp; accessoires</span></div></div>
-<div class="source-line">Source : exist.com.tn · catégories du site officiel</div>
-</div><div class="photo-frame tilt"><img src="assets/hero-mobile.webp" alt="Visuel conceptuel de la campagne" /><div class="photo-caption">EXIST <span>— ÉLÉGANCE MASCULINE</span></div></div></div>
-</div><template class="speaker-notes">Décrire l’activité d’EXIST sans inventer son année de création ou ses chiffres de ventes. Présenter les catégories observables sur le site officiel et préciser que notre communication se focalise sur le produit choisi.</template>
-</section>
-<section class="slide s-light" data-title="Le produit" data-section="CONTEXTE" data-duration="50" data-index="2" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>02 / LE PRODUIT</div>
-<div class="split two-unequal"><div class="product-stage"><div class="product-halo"></div><img class="suit-cutout" src="assets/suit-concept.png" alt="Costume 3 pièces conceptuel"/><span class="float-label top">VESTE</span><span class="float-label left">GILET</span><span class="float-label bottom">PANTALON</span></div>
-<div class="copy-section"><h1 class="big dark-text">Costume <em>3 pièces</em><br>Slim-Fit.</h1><p class="lead dark-text">Une tenue complète destinée aux moments marquants : mariages, fiançailles et cérémonies.</p>
-<div class="feature-rows"><div><b>01</b><span>Silhouette moderne et structurée</span></div><div><b>02</b><span>Trois pièces à associer</span></div><div><b>03</b><span>Recherche d’élégance et de confiance</span></div></div><div class="caution">Visuels de concept · référence, prix et disponibilité à confirmer auprès d’EXIST.</div>
-</div></div>
-</div><template class="speaker-notes">Présenter le produit étudié, pas toute la collection de la marque. Préciser qu’il s’agit d’une catégorie/type de costume trois pièces Slim-Fit, dont le SKU exact reste à vérifier. Les visuels sont des concepts de la campagne.</template>
-</section>
-<section class="slide s-dark" data-title="Notre persona : Yassine" data-section="CONTEXTE" data-duration="65" data-index="3" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>03 / CIBLE PRINCIPALE</div>
-<div class="split" style="grid-template-columns:1fr .85fr"><div class="persona-copy"><h1 class="big">Yassine.<br><em>28 ans.</em></h1><p class="lead">Il prépare un événement important. Son objectif : <strong>être élégant et marquer les esprits</strong>, tout en réalisant un achat réfléchi.</p>
-<div class="persona-chips"><span>📍 Tunis / Bizerte</span><span>🎩 Événement spécial</span><span>📱 Instagram &amp; avis</span><span>✂️ Coupe Slim-Fit</span></div>
-<blockquote>« Je veux une tenue qui marque les esprits avec une coupe impeccable, mais je veux aussi faire un achat intelligent. »</blockquote>
-</div><div class="poster-tilt tilt"><img src="assets/persona-yassine-character.png" alt="Portrait généré de Yassine, persona fictif de 28 ans" class="zoomable" data-caption="Yassine · 28 ans · personnage fictif généré pour le projet"/><div class="poster-stamp">YASSINE · PERSONNAGE FICTIF</div></div></div>
-</div><template class="speaker-notes">Le persona représente un client-type construit pour le cours ; ce n’est pas une personne réelle étudiée statistiquement. Décrire ses motivations : prestige, belle coupe, achat intelligent ; et ses sources d’influence : proches et réseaux sociaux.</template>
-</section>
-<section class="slide s-light" data-title="Carte d’empathie" data-section="CONTEXTE" data-duration="55" data-index="4" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>04 / POINT DE DÉPART</div>
-<h1 class="big dark-text small-big">La carte d’empathie <em>guide nos choix.</em></h1>
-<div class="empathy-layout"><div class="empathy-image"><img src="assets/carte-empathie.png" alt="Carte d’empathie de Yassine, source du groupe" class="zoomable" data-caption="Carte d’empathie complète — cliquer pour agrandir"/><span>Cliquer pour agrandir ↗</span></div><div class="insights">
-<div><b>IL PENSE</b><p>« Une tenue qui marque les esprits. »</p></div><div><b>IL VOIT</b><p>Des tendances Slim-Fit et des looks élégants.</p></div><div><b>IL CRAINT</b><p>Une mauvaise taille, des retouches et un budget élevé.</p></div><div><b>IL VEUT</b><p>Du style, du conseil et un achat rassurant.</p></div></div></div>
-</div><template class="speaker-notes">Expliquer en une minute que chaque contenu du plan découle d’un besoin identifié dans la carte : inspiration pour attirer, réassurance sur la taille pour convertir, conseils d’entretien et accessoires pour fidéliser. La promotion 50 % évoquée dans la carte n’est pas présentée comme une offre en vigueur.</template>
-</section>
-<section class="slide s-journey" data-title="Le parcours client" data-section="STRATÉGIE" data-duration="45" data-index="5" aria-hidden="true">
-<div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>05 / NOTRE LOGIQUE MARKETING</div>
-<h1 class="big">Une campagne.<br><em>Un parcours cohérent.</em></h1>
-<div class="journey-grid">
-<div class="journey-card tilt"><div class="journey-step">01</div><span class="journey-icon">◉</span><h2>ATTIRER</h2><p>Faire découvrir le costume dans les fils d’actualité.</p><small>Facebook · Instagram · Reels</small></div>
-<div class="journey-arrow">→</div>
-<div class="journey-card tilt"><div class="journey-step">02</div><span class="journey-icon">◇</span><h2>CONVERTIR</h2><p>Réduire les hésitations, faciliter l’action.</p><small>Landing page · Guide · CTA</small></div>
-<div class="journey-arrow">→</div>
-<div class="journey-card tilt"><div class="journey-step">03</div><span class="journey-icon">♡</span><h2>FIDÉLISER</h2><p>Prolonger la relation et encourager le retour.</p><small>Email · Conseils · Accessoires</small></div>
+<section class="slide s-cover" data-title="Le grand jour commence avant" data-section="CAMPAGNE" data-duration="40" data-index="0" aria-hidden="false">
+<div class="cover-photo depth" data-depth=".035" style="background-image:linear-gradient(100deg,rgba(5,5,7,.96),rgba(7,7,9,.72) 45%,rgba(7,7,9,.08)),url('assets/hero-desktop.webp')"></div>
+<img class="cover-ribbon depth" data-depth=".08" src="assets/red-ribbon.webp" alt="" aria-hidden="true"/>
+<div class="cover-copy"><div class="eyebrow"><span></span>PROJET ACADÉMIQUE · STRATÉGIE DIGITALE</div>
+<h1 class="display-label">LE GRAND JOUR<br><em>COMMENCE AVANT.</em></h1>
+<p class="cover-summary">Campagne pour un costume EXIST de cérémonie, de la première recherche au suivi après achat.</p>
 </div>
-</div><template class="speaker-notes">Présenter les trois étapes avant le détail : découverte, intention d’achat, relation post-achat. Insister sur la cohérence entre canaux et besoins. Les résultats chiffrés sont des objectifs proposés, non des performances observées.</template>
+<div class="cover-foot"><span>EXIST · Costume trois pièces gris chiné</span><span>20 MIN · FR</span></div>
+<template class="speaker-notes">Présenter le problème commercial : un homme qui prépare une cérémonie doit choisir une coupe, une taille et un prix sans prendre le risque d’un mauvais achat. La proposition s’appuie sur une référence EXIST visible en ligne et reste un plan académique, sans résultats de campagne revendiqués.</template>
 </section>
-<section class="slide s-goal attract" data-title="Attirer — objectif SMART" data-section="ATTIRER" data-duration="65" data-index="6" aria-hidden="true">
+<section class="slide s-light" data-title="Diagnostic digital et benchmark" data-section="DIAGNOSTIC" data-duration="85" data-index="1" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>OBJECTIF 1 / ATTIRER — SMART</div>
-<h1 class="big">Créer le <em>premier contact.</em></h1>
-<div class="goal-layout"><div class="goal-numbers"><div class="metric"><div class="metric-value">40 000</div><div class="metric-label">impressions</div><p>Facebook et Instagram</p></div><div class="metric"><div class="metric-value">1 200</div><div class="metric-label">sessions</div><p>sur la landing page</p></div></div><div class="goal-summary"><div class="goal-period">DU 1 AU 31 DÉCEMBRE 2026</div><p>Faire découvrir le costume 3 pièces Slim-Fit EXIST à une audience concernée par les événements, puis l’amener sur notre page de campagne.</p><div class="smart-stack"><div class="smart-line"><b>S</b><span>Notoriété du costume 3 pièces</span></div><div class="smart-line"><b>M</b><span>Impressions + sessions attribuées</span></div><div class="smart-line"><b>A</b><span>À tester avec un budget média</span></div><div class="smart-line"><b>R</b><span>Pertinent pour le persona Yassine</span></div><div class="smart-line"><b>T</b><span>31 jours</span></div></div></div></div>
-<div class="caveat">Objectifs prévisionnels : aucune impression ni visite réelle n’est revendiquée.</div>
-</div><template class="speaker-notes">Objectif SMART : du 1 au 31 décembre 2026, 40 000 impressions sur Facebook/Instagram et 1 200 sessions attribuées à la campagne. Nous avons distingué le réalisme de l’objectif de sa validation : atteignabilité à tester selon budget et données Meta.</template>
+<div class="eyebrow"><span></span>DIAGNOSTIC / OFFRE EN LIGNE</div>
+<h1 class="big small-big dark-text">Diagnostic digital et benchmark</h1>
+<p class="lead dark-text">Comparaison de pages de costumes consultées le 9 décembre 2026. Les références et pièces vendues diffèrent.</p>
+<div class="benchmark-grid">
+<div class="benchmark-column exist"><small>EXIST · OFFRE ÉTUDIÉE</small><h2>Le produit est identifiable</h2><p>Référence, coupe, couleur, prix et tailles apparaissent sur la fiche du costume trois pièces.</p><strong>299,990 TND · tailles 46, 48, 50</strong><a href="https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html" target="_blank" rel="noopener">Fiche produit officielle ↗</a></div>
+<div class="benchmark-column"><small>CELIO TUNISIE</small><h2>Le service réduit le doute</h2><p>La rubrique Costumes sépare vestes, pantalons, gilets et accessoires. Le site propose un guide des tailles et l’e-réservation.</p><strong>Point à reprendre</strong><p class="benchmark-detail">Rendre l’essayage et la vérification de taille faciles à trouver.</p><a href="https://celio.tn/collection/costumes.html" target="_blank" rel="noopener">Rubrique officielle ↗</a></div>
+<div class="benchmark-column"><small>ZARA TUNISIE</small><h2>Le choix est très large</h2><p>La page présente plusieurs coupes et idées de tenues pour les événements. Un exemple Slim Fit affiche veste 399 TND et pantalon 219 TND.</p><strong>Deux pièces listées · 618 TND</strong><p class="benchmark-detail">Repère concurrentiel indicatif, pas une comparaison à produit égal.</p><a href="https://www.zara.com/tn/fr/homme-costumes-l808.html" target="_blank" rel="noopener">Collection officielle ↗</a></div>
+</div>
+<div class="benchmark-decision"><b>Décision pour EXIST</b><span>Présenter une référence précise, son look complet et les repères de taille. Caler la campagne sur les périodes de demande et les tailles en stock. Ne pas revendiquer un avantage de prix ou de service sans preuve.</span></div>
+<div class="source-line">Sources : <a href="https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html" target="_blank" rel="noopener">EXIST</a> · <a href="https://celio.tn/collection/costumes.html" target="_blank" rel="noopener">Celio Tunisie</a> · <a href="https://www.zara.com/tn/fr/homme-costumes-l808.html" target="_blank" rel="noopener">Zara Tunisie</a>. Prix et assortiment susceptibles de changer.</div>
+</div>
+<template class="speaker-notes">Les trois pages publiques montrent des façons différentes de présenter l’offre. EXIST donne un exemple vérifiable de costume trois pièces avec référence, prix et tailles. Celio rend visibles le guide des tailles et l’e-réservation. Zara expose une sélection plus large et des prix distincts par pièce ; le total de 618 TND correspond à une veste et un pantalon Slim Fit affichés séparément, donc ce n’est pas un comparable parfait. L’opportunité proposée à EXIST consiste à relier un produit précis aux réponses sur la coupe et le choix, puis à caler la diffusion sur les périodes de demande et les tailles réellement en stock. Aucune donnée de saisonnalité n’est fournie ici. Cela ne prouve pas que le prix ou le service d’EXIST soit supérieur. Sources consultées le 9 décembre 2026 : https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html ; https://celio.tn/collection/costumes.html ; https://www.zara.com/tn/fr/homme-costumes-l808.html</template>
 </section>
-<section class="slide s-dark" data-title="Attirer — cible" data-section="ATTIRER" data-duration="50" data-index="7" aria-hidden="true">
+<section class="slide s-product-demo" data-title="Produit et proposition de valeur" data-section="OFFRE" data-duration="65" data-index="2" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>ATTIRER / 02 — CIBLE</div>
-<div class="split"><div><h1 class="big">Le Yassine <em>qui découvre.</em></h1><p class="lead">Hommes de <strong>23–35 ans</strong> intéressés par la mode masculine, les mariages et les événements, notamment dans le Grand Tunis et à Bizerte.</p>
-<div class="truth-box">Segment 23–35 ans = <b>hypothèse de ciblage</b> ; Yassine 28 ans = <b>persona étudié</b>.</div></div><div class="empathy-cards">
-<div><small>CE QU’IL VOIT</small><strong>Des looks Slim-Fit sur les réseaux.</strong></div><div><small>CE QU’IL ENTEND</small><strong>Conseils et avis de ses proches.</strong></div><div><small>CE QU’IL RESSENT</small><strong>L’envie d’impressionner.</strong></div><div><small>NOTRE RÉPONSE</small><strong>Inspiration visuelle et preuve sociale.</strong></div></div></div>
-</div><template class="speaker-notes">Décrire la cible de prospection et distinguer les faits issus du persona des segments publicitaires proposés. Relier explicitement les publications à ce qu’il voit et entend dans la carte d’empathie.</template>
+<div class="eyebrow"><span></span>OFFRE / RÉFÉRENCE VÉRIFIABLE</div>
+<h1 class="big small-big">Un produit précis, une promesse claire</h1>
+<div class="offer-layout">
+<figure class="offer-figure"><img src="https://www.exist.com.tn/155846-large_default/costume-complet.jpg" alt="Photo du costume EXIST référence 10130000202IX" onerror="this.onerror=null;this.src='assets/suit-concept.png';this.alt='Visuel conceptuel de costume trois pièces, en remplacement de la photo officielle indisponible';this.classList.add('concept-fallback')"/><figcaption>Produit EXIST · réf. 10130000202IX</figcaption></figure>
+<div class="offer-copy"><p class="offer-name">Costume trois pièces<br><em>gris chiné · coupe slim</em></p>
+<div class="offer-price"><strong>299,990 TND</strong><span>prix affiché · prix initial 449,990 TND</span></div>
+<div class="offer-facts"><div><b>Tailles indiquées</b><span>46 · 48 · 50</span></div><div><b>Composition</b><span>Veste · gilet · pantalon</span></div><div><b>Réassurance affichée</b><span>Livraison magasin · échange ou retour sous 10 jours</span></div></div>
+<p class="offer-promise"><b>Promesse de campagne à tester</b><br>Le bon costume, au clair avant le grand jour : une référence, un prix et des repères de taille dans le même parcours.</p>
+<p class="source-line"><a href="https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html" target="_blank" rel="noopener">Vérifier le produit chez EXIST ↗</a> · Prix et tailles relevés le 9 décembre 2026, à confirmer avant diffusion.</p></div></div>
+</div>
+<template class="speaker-notes">La page EXIST consultée affiche la référence 10130000202IX, costume trois pièces gris chiné, à 299,990 TND au lieu de 449,990 TND. Elle liste les tailles 46, 48 et 50 et mentionne une livraison en magasin ainsi qu’un échange ou retour sous dix jours. Ces éléments peuvent changer : revérifier la page avant chaque diffusion. L’image principale vient de la fiche officielle ; si elle ne charge pas, l’image locale est une illustration conceptuelle et non une photo du SKU. Le positionnement proposé promet la clarté de l’offre et de la taille, pas une caractéristique unique ou une supériorité non vérifiée. Source consultée le 9 décembre 2026 : https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html</template>
 </section>
-<section class="slide s-dark" data-title="Attirer — leviers" data-section="ATTIRER" data-duration="55" data-index="8" aria-hidden="true">
+<section class="slide s-journey" data-title="Insight et parcours client" data-section="PARCOURS" data-duration="50" data-index="3" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>ATTIRER / 03 — LEVIERS ET JUSTIFICATION</div>
-<h1 class="big small-big">Les canaux où <em>l’attention naît.</em></h1>
-<div class="lever-grid"><div class="lever-card tilt"><span class="lever-icon">◎</span><h3>Instagram</h3><p>Posts, carrousels et inspirations de cérémonie.</p><small><b>Pourquoi :</b> Yassine observe les tendances et les tenues portées.</small></div><div class="lever-card tilt"><span class="lever-icon">f</span><h3>Facebook</h3><p>Diffusion et partage des publications.</p><small><b>Pourquoi :</b> Les recommandations sociales influencent son choix.</small></div><div class="lever-card tilt"><span class="lever-icon">▶</span><h3>Reel</h3><p>Transformer un look quotidien en silhouette de cérémonie.</p><small><b>Pourquoi :</b> Une vidéo courte illustre la transformation et la coupe.</small></div><div class="lever-card tilt"><span class="lever-icon">↗</span><h3>Meta Ads</h3><p>Amplifier les meilleurs contenus auprès du segment cible.</p><small><b>Pourquoi :</b> Une stratégie payante permet de dépasser la portée organique.</small></div></div>
-<div class="source-line">Limite : le budget et les résultats des publicités ne sont pas encore validés.</div>
-</div><template class="speaker-notes">Donner pour chaque levier son rôle et son pourquoi. Ne pas citer de CTR ou CPM de campagne comme si des publicités étaient diffusées. Un export test de 15 secondes existe, mais ses visuels et son contraste restent à améliorer avant validation.</template>
+<div class="eyebrow"><span></span>INSIGHT / PARCOURS CLIENT</div>
+<h1 class="big small-big">Une hésitation, quatre actions mesurables</h1>
+<div class="insight-statement"><div><b>Yassine · 28 ans</b><span>Persona fictif construit pour le cours</span></div><blockquote>« Je veux être élégant, sans me tromper de coupe ni de taille. »</blockquote><small>Hypothèse issue de la carte d’empathie · à confirmer par des entretiens clients.</small></div>
+<div class="journey-strip">
+<div class="journey-stage"><small>01 · DÉCOUVERTE</small><h2>Il imagine son look</h2><p>Reel ou création de cérémonie</p><b>Sortie : visite attribuée</b></div>
+<div class="journey-stage"><small>02 · COMPARAISON</small><h2>Il vérifie l’offre</h2><p>Référence, prix et guide des tailles</p><b>Sortie : clic produit ou guide</b></div>
+<div class="journey-stage"><small>03 · ACHAT</small><h2>La commande est confirmée</h2><p>Événement de vente e-commerce ou preuve de vente boutique</p><b>Sortie : client identifié</b></div>
+<div class="journey-stage"><small>04 · APRÈS-ACHAT</small><h2>La relation continue</h2><p>Conseils et accessoires si consentement CRM</p><b>Sortie : achat complémentaire</b></div>
+</div>
+<div class="journey-rule"><b>Règle d’attribution</b><span>Un clic mesure un intérêt. Seule une commande confirmée prouve une vente ; le CRM reçoit les acheteurs identifiés qui ont consenti.</span></div>
+</div>
+<template class="speaker-notes">Yassine est un persona pédagogique, pas le résultat d’une étude statistique. Sa crainte d’une mauvaise taille et d’un mauvais achat vient de la carte d’empathie du projet. Présenter cela comme une hypothèse à vérifier par quelques entretiens ou par les questions reçues en boutique. Le parcours progresse par des actions distinctes : visite attribuée, interaction avec le guide ou clic vers la fiche produit, commande confirmée, puis contact CRM uniquement si l’achat est réel et le consentement présent. Un clic sortant ne devient pas artificiellement une vente.</template>
 </section>
-<section class="slide s-assets" data-title="Attirer — contenus créés" data-section="ATTIRER" data-duration="65" data-index="9" aria-hidden="true">
+<section class="slide s-goal attract" data-title="Objectif d’acquisition et prévision" data-section="ATTIRER" data-duration="80" data-index="4" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>ATTIRER / 04 — CONTENUS CRÉÉS</div>
-<h1 class="big small-big">Des visuels qui <em>donnent envie.</em></h1>
-<div class="assets-attract"><div class="social-phone tilt"><img src="assets/attirer-01.png" class="zoomable" data-caption="Publication de campagne 01" alt="Publication de campagne EXIST 01"/><span>POST FACEBOOK / INSTAGRAM</span></div><div class="social-phone tilt"><img src="assets/attirer-02.png" class="zoomable" data-caption="Publication de campagne 02" alt="Publication de campagne EXIST 02"/><span>POST DE CAMPAGNE 02</span></div><div class="reel-concept"><span class="reel-clap">▣</span><small>FORMAT À FINALISER</small><h2>Un look.<br><em>Une transformation.</em></h2><p>Reel 15–30 s : tenue quotidienne → costume → moment de cérémonie → CTA.</p><div class="micro-roadmap">0–5 s · Attention<br>5–20 s · Transformation<br>20–30 s · Découverte</div><div class="caveat">Export test disponible ; version finale non validée.</div></div></div>
-</div><template class="speaker-notes">Montrer les créations, puis expliquer que les deux images servent la découverte de la collection. Le Reel dispose d’un export test de 15 secondes ; ses visuels et son contraste restent à améliorer. Le fichier de 25 secondes est incomplet et ne doit pas être présenté comme livrable final. Les pages Facebook/Instagram publiées sont à vérifier.</template>
+<div class="eyebrow"><span></span>ATTIRER / OBJECTIF &amp; CALCUL</div>
+<h1 class="big small-big">1 200 sessions en 30 jours</h1>
+<p class="goal-intro">Objectif proposé pour les hommes de 23 à 35 ans du Grand Tunis et de Bizerte, intéressés par une cérémonie. Segment de test issu du persona, à valider.</p>
+<div class="forecast-layout">
+<div class="forecast-budget"><small>BUDGET MÉDIA PRÉVISIONNEL</small><strong>320 <i>TND</i></strong><span>hors création des contenus</span></div>
+<div class="forecast-math"><div><b>320 TND ÷ 8 TND CPM × 1 000</b><span>= 40 000 impressions</span></div><div><b>40 000 × 3,75 % CTR</b><span>= 1 500 clics publicitaires</span></div><div><b>1 500 × 80 % de sessions mesurées</b><span>= 1 200 sessions · 0,27 TND/session</span></div></div>
+</div>
+<div class="forecast-caveat"><b>Objectif SMART</b><span>Générer 1 200 sessions attribuées en 30 jours, avec un coût moyen inférieur ou égal à 0,27 TND/session. CPM, CTR et taux de sessions sont des hypothèses à valider. Baseline réelle à relever dans GA4 avant lancement.</span></div>
+</div>
+<template class="speaker-notes">Présenter le calcul plutôt que les lettres SMART. Avec 320 TND et un CPM hypothétique de 8 TND, le plan achète 40 000 impressions. Un CTR estimé à 3,75 % donne 1 500 clics. Si 80 % deviennent des sessions mesurées, la page reçoit 1 200 sessions et le coût moyen s’établit à 320 / 1 200 = 0,267 TND, arrondi à 0,27. Ces valeurs ne décrivent ni EXIST ni des résultats Meta réels. Elles servent de scénario à tester. L’audience 23–35 ans et Grand Tunis/Bizerte est proposée à partir du persona, pas issue d’une étude de marché. La baseline de trafic réelle reste à relever dans GA4 avant lancement.</template>
 </section>
-<section class="slide s-goal convert" data-title="Convertir — objectif SMART" data-section="CONVERTIR" data-duration="65" data-index="10" aria-hidden="true">
+<section class="slide s-dark" data-title="Plan d’acquisition" data-section="ATTIRER" data-duration="80" data-index="5" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>OBJECTIF 2 / CONVERTIR — SMART</div>
-<h1 class="big">Transformer l’intérêt<br>en <em>action mesurable.</em></h1>
-<div class="goal-layout"><div class="goal-numbers"><div class="metric"><div class="metric-value">120</div><div class="metric-label">clics vers EXIST</div><p>microconversions</p></div><div class="metric"><div class="metric-value">180</div><div class="metric-label">guides complétés</div><p>aide à la décision</p></div></div><div class="goal-summary"><div class="goal-period">DU 1 DÉCEMBRE 2026 AU 31 JANVIER 2027</div><p>À partir de <b>1 200 sessions ciblées</b>, accompagner le prospect jusqu’au choix de sa taille et au clic vers le site marchand officiel.</p><div class="smart-stack"><div class="smart-line"><b>S</b><span>Aider à choisir puis poursuivre l’achat</span></div><div class="smart-line"><b>M</b><span>120 clics + 180 guides complétés</span></div><div class="smart-line"><b>A</b><span>Hypothèses 10 % et 15 % à tester</span></div><div class="smart-line"><b>R</b><span>Répond au frein de taille / confiance</span></div><div class="smart-line"><b>T</b><span>Deux mois</span></div></div></div></div>
-<div class="caveat">Un clic vers la boutique ≠ une commande confirmée.</div>
-</div><template class="speaker-notes">Le plan vise 120 clics vers le site officiel et 180 guides complétés sur une base de 1 200 sessions. Les 10 % et 15 % sont des ratios de planification, pas une performance attestée. La mesure exacte doit compter des sessions distinctes par événement.</template>
+<div class="eyebrow"><span></span>ATTIRER / CIBLAGE, CONTENU, BUDGET</div>
+<h1 class="big small-big">Un test, puis une décision</h1>
+<div class="campaign-meta"><div><b>CIBLE PROPOSÉE</b><span>Hommes 23–35 · Grand Tunis et Bizerte · cérémonie</span></div><div><b>BUDGET MÉDIA</b><span>80 TND de test + jusqu’à 240 TND de diffusion</span></div><div><b>DESTINATION</b><span>Landing de campagne puis fiche officielle du SKU</span></div></div>
+<div class="campaign-table">
+<div class="campaign-row campaign-head"><span>Action</span><span>Création et CTA</span><span>Période</span><span>Mesure</span></div>
+<div class="campaign-row"><b>Reel transformation</b><span>Un mariage approche ? · « Voir le costume »</span><span>J1–J7 · test A</span><span>CTR · sessions · coût/session</span></div>
+<div class="campaign-row"><b>Carrousel cérémonie</b><span>3 looks pour 3 occasions · « Trouvez votre look »</span><span>J1–J7 · test B</span><span>Clics · sauvegardes · sessions</span></div>
+<div class="campaign-row"><b>Diffusion Meta</b><span>Répartir 40 TND par création, puis amplifier la meilleure</span><span>J8–J30 · jusqu’à 240 TND</span><span>CPM · CTR · coût/session</span></div>
+</div>
+<p class="source-line">Les créations actuelles sont des maquettes. Le Reel et le carrousel doivent être finalisés et adaptés au SKU réel avant diffusion. Retargeting uniquement si le suivi est autorisé.</p>
+</div>
+<template class="speaker-notes">Expliquer la cible comme un choix de test, pas comme un segment validé par des données réelles. Deux angles créatifs reçoivent chacun 40 TND durant la première semaine. Si un angle génère des sessions à 0,27 TND ou moins après un volume comparable, le budget restant peut soutenir cette création. Sinon, retravailler l’accroche, le CTA ou la destination et ne pas amplifier à l’aveugle. Les 320 TND couvrent le média uniquement ; les coûts de production et le temps de l’équipe ne sont pas chiffrés. Les maquettes existent, mais elles doivent être synchronisées avec le vrai produit et la vidéo finale n’est pas validée.</template>
 </section>
-<section class="slide s-dark" data-title="Convertir — cible" data-section="CONVERTIR" data-duration="50" data-index="11" aria-hidden="true">
+<section class="slide s-assets" data-title="Créations publicitaires à tester" data-section="ATTIRER" data-duration="80" data-index="6" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>CONVERTIR / 02 — CIBLE</div>
-<div class="split"><div><h1 class="big">Le Yassine<br><em>qui hésite.</em></h1><p class="lead">Il connaît la collection, mais veut vérifier que son costume est à la bonne taille et qu’il prend une décision raisonnable.</p><blockquote>« Je ne veux pas payer pour un costume qui nécessite ensuite des retouches coûteuses. »</blockquote></div><div class="fears">
-<div><b>01</b><span>Coupe Slim-Fit mal ajustée</span></div><div><b>02</b><span>Prix et qualité perçue</span></div><div><b>03</b><span>Disponibilité et temps avant l’événement</span></div><div class="fears-answer"><strong>Solution</strong><p>Une expérience produit claire, un guide indicatif et un CTA vers la boutique officielle.</p></div></div></div>
-</div><template class="speaker-notes">Illustrer le changement de cible : nous ne parlons plus aux personnes qui découvrent la marque, mais aux prospects intéressés, visiteurs ou personnes qui comparent des options. Les frustrations sont directement issues de la carte d’empathie.</template>
+<div class="eyebrow"><span></span>ATTIRER / CRÉATIONS A ET B</div>
+<h1 class="big small-big">Deux angles pour une même offre</h1>
+<div class="creative-grid">
+<figure class="creative-figure"><img src="assets/attirer-01.png" class="zoomable" data-caption="Création A · Faites une impression inoubliable" alt="Maquette EXIST avec un homme en costume trois pièces"/><figcaption><b>A · L’impression mémorable</b><span>Accroche événement · format à décliner en Reel</span><small>CTA : Voir le costume</small></figcaption></figure>
+<figure class="creative-figure"><img src="assets/attirer-02.png" class="zoomable" data-caption="Création B · L’élégance des grandes occasions" alt="Maquette EXIST sur les grandes occasions"/><figcaption><b>B · L’élégance des occasions</b><span>Mariage et cérémonie · format à décliner en carrousel</span><small>CTA : Trouvez votre look</small></figcaption></figure>
+</div>
+<div class="creative-note"><b>Test A/B</b><span>Comparer le coût par session attribuée et les clics vers la référence. Les visuels sont conceptuels : couleur, photo, prix et disponibilité doivent correspondre au produit en stock.</span></div>
+</div>
+<template class="speaker-notes">Les deux créations visibles sont des maquettes de campagne et ne sont pas des photos officielles du produit. L’angle A parle de l’impression produite, l’angle B des occasions. Les déclinaisons vidéo et carrousel restent à réaliser ou finaliser. Avant diffusion, remplacer ou ajuster les visuels afin de représenter le costume gris chiné choisi, puis vérifier prix, tailles et disponibilité. Mesurer les deux angles avec des liens UTM distincts et GA4, en comparant coût par session, pas seulement les impressions.</template>
 </section>
-<section class="slide s-dark" data-title="Convertir — leviers" data-section="CONVERTIR" data-duration="55" data-index="12" aria-hidden="true">
+<section class="slide s-goal" data-title="Objectif de conversion" data-section="CONVERTIR" data-duration="75" data-index="7" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>CONVERTIR / 03 — LEVIERS ET JUSTIFICATION</div>
-<h1 class="big small-big">Lever les freins.<br><em>Faciliter le choix.</em></h1>
-<div class="lever-grid"><div class="lever-card tilt"><span class="lever-icon">▣</span><h3>Landing page</h3><p>Mettre en scène le costume et ses caractéristiques.</p><small><b>Pourquoi :</b> Yassine a besoin d’informations regroupées et claires.</small></div><div class="lever-card tilt"><span class="lever-icon">↔</span><h3>Guide de tailles</h3><p>Proposer une aide indicative au choix.</p><small><b>Pourquoi :</b> L’ajustement constitue son principal frein.</small></div><div class="lever-card tilt"><span class="lever-icon">⌁</span><h3>GSAP + 3D</h3><p>Explorer silhouette, détails et occasions.</p><small><b>Pourquoi :</b> L’expérience visuelle rend les spécificités lisibles.</small></div><div class="lever-card tilt"><span class="lever-icon">➜</span><h3>CTA + retargeting</h3><p>Conduire vers EXIST puis relancer avec consentement.</p><small><b>Pourquoi :</b> La comparaison peut retarder le passage à l’action.</small></div></div>
-</div><template class="speaker-notes">Expliquer qu’une animation n’est pas un objectif marketing : elle doit aider à inspecter le produit, montrer le tissu ou faire ressortir le guide des tailles. Les promesses de taille, de disponibilité et de service nécessitent vérification.</template>
+<div class="eyebrow"><span></span>CONVERTIR / OBJECTIF MESURABLE</div>
+<h1 class="big small-big">Mesurer l’intention avant la vente</h1>
+<div class="conversion-layout">
+<div class="conversion-base"><strong>1 200</strong><span>sessions attribuées prévues</span><small>sur 30 jours</small></div>
+<div class="conversion-targets"><div><b>120</b><span>clics sortants vers la fiche officielle · cible 10 %</span><small>Événement GA4 : product_outbound_click</small></div><div><b>180</b><span>ouvertures du guide de tailles · cible 15 %</span><small>Événement GA4 : size_guide_open</small></div></div>
+</div>
+<div class="conversion-caveat"><b>Ce que ces KPI prouvent</b><span>Un clic sortant et une ouverture du guide sont des microconversions. Ils peuvent concerner les mêmes sessions et ne prouvent pas une commande. Les achats exigent les données e-commerce ou boutique d’EXIST.</span></div>
+<p class="source-line">Cibles de planification à mesurer avec GA4 et des liens UTM ; base de référence réelle encore inconnue.</p>
+</div>
+<template class="speaker-notes">L’objectif porte sur deux événements séparés dans les 1 200 sessions : 120 clics vers la fiche produit et 180 ouvertures du guide de tailles. Les taux de 10 % et 15 % sont des cibles de planification, pas des taux observés. Les événements peuvent se produire dans une même session, donc on ne les additionne pas pour calculer des visiteurs distincts. Aucun clic ne sera présenté comme une vente. Pour mesurer les achats, il faut une confirmation de commande ou une remontée des ventes d’EXIST.</template>
 </section>
-<section class="slide s-product-demo" data-title="Convertir — contenu créé" data-section="CONVERTIR" data-duration="80" data-index="13" aria-hidden="true">
+<section class="slide s-dark" data-title="Freins d’achat et réponses" data-section="CONVERTIR" data-duration="90" data-index="8" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>CONVERTIR / 04 — APPLICATION WEB CRÉÉE</div>
-<div class="split"><div><h1 class="big">Une landing page<br><em>pensée pour convaincre.</em></h1><p class="lead">Un prototype pour explorer le costume, comparer les détails et trouver des repères de taille.</p>
-<div class="demo-steps"><div><b>01</b><span>Découvrir la coupe et les détails</span></div><div><b>02</b><span>Explorer le guide des tailles</span></div><div><b>03</b><span>Aller sur exist.com.tn</span></div></div>
-<a class="cta" href="https://exist-landing-orpin.vercel.app/" target="_blank" rel="noopener">OUVRIR LE SITE EN LIGNE ↗</a><div class="source-line">Site en ligne · explorez la page directement dans la présentation.</div>
-</div><div class="landing-preview live-preview"><iframe id="landing-live" title="Landing page EXIST en ligne" data-src="https://exist-landing-orpin.vercel.app/" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
-</div><template class="speaker-notes">La landing page en ligne se charge automatiquement dans cette diapositive. Montrer la galerie, le guide et le bouton vers la boutique. Le bouton ouvre aussi le site dans un nouvel onglet. Une connexion internet est nécessaire.</template>
+<div class="eyebrow"><span></span>CONVERTIR / OBSTACLE, SOLUTION, KPI</div>
+<h1 class="big small-big">Chaque élément répond à un doute</h1>
+<div class="barrier-table">
+<div class="barrier-row barrier-head"><span>Frein de Yassine</span><span>Réponse dans le parcours</span><span>Événement à suivre</span></div>
+<div class="barrier-row"><b>Quelle taille choisir ?</b><span>Guide clair, mesures et lien vers les tailles disponibles</span><span>size_guide_open · size_guide_complete</span></div>
+<div class="barrier-row"><b>Quel est le vrai prix ?</b><span>Prix et conditions visibles avant le clic vers EXIST</span><span>product_outbound_click</span></div>
+<div class="barrier-row"><b>Que contient le costume ?</b><span>Galerie et fiche : veste, gilet, pantalon, couleur et coupe</span><span>product_gallery_interaction</span></div>
+<div class="barrier-row"><b>La taille est-elle disponible ?</b><span>Afficher la fiche officielle et ses tailles à jour</span><span>product_page_view · stock check</span></div>
+</div>
+<p class="barrier-foot">Les animations servent la lecture du produit. Elles ne remplacent ni un avantage commercial vérifié ni une preuve de stock.</p>
+</div>
+<template class="speaker-notes">Relier chaque fonction à un frein concret. Le guide traite l’incertitude de taille ; la page produit expose le prix et les tailles ; la galerie aide à examiner l’ensemble. Enregistrer chaque événement une seule fois avec un nom stable. Les événements de stock dépendent de la possibilité technique d’accéder aux données d’EXIST ; sinon, le clic vers la fiche est la mesure disponible. La 3D ou GSAP peut soutenir l’inspection visuelle, mais ne constitue pas à elle seule un levier de conversion.</template>
 </section>
-<section class="slide s-goal retain" data-title="Fidéliser — objectif SMART" data-section="FIDÉLISER" data-duration="65" data-index="14" aria-hidden="true">
+<section class="slide s-product-demo" data-title="Démonstration du parcours landing page" data-section="CONVERTIR" data-duration="135" data-index="9" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>OBJECTIF 3 / FIDÉLISER — SMART</div>
-<h1 class="big">L’élégance <em>continue.</em></h1>
-<div class="goal-layout"><div class="goal-numbers"><div class="metric"><div class="metric-value">25</div><div class="metric-label">clics accessoires</div><p>retour vers la gamme</p></div><div class="metric"><div class="metric-value">10</div><div class="metric-label">consultations carte</div><p>fidélité EXIST</p></div></div><div class="goal-summary"><div class="goal-period">DU 1 JANVIER AU 28 FÉVRIER 2027</div><p>Sur une cohorte pilote <b>hypothétique de 200 clients consentants</b>, prolonger la relation par des conseils et des recommandations adaptées.</p><div class="smart-stack"><div class="smart-line"><b>S</b><span>Entretenir la relation post-achat</span></div><div class="smart-line"><b>M</b><span>25 clics + 10 consultations</span></div><div class="smart-line"><b>A</b><span>À tester sur 200 contacts autorisés</span></div><div class="smart-line"><b>R</b><span>Favoriser le réemploi et les accessoires</span></div><div class="smart-line"><b>T</b><span>Janvier–février 2027</span></div></div></div></div>
-<div class="caveat">La cohorte de 200 clients exige accès CRM et consentement ; elle n’est pas issue des 120 clics.</div>
-</div><template class="speaker-notes">Présenter le scénario CRM comme une hypothèse soumise à validation. Un costume a une fréquence de réachat faible : il est plus logique de proposer entretien et accessoires. Les clics accessoires et visites de la carte ne sont pas des réachats confirmés.</template>
+<div class="eyebrow"><span></span>CONVERTIR / PROTOTYPE ET DESTINATION</div>
+<div class="landing-demo-layout"><div class="landing-demo-copy"><h1 class="big small-big">Le prototype raconte le choix</h1><p class="lead">Démonstration de la galerie, du guide et du passage vers la boutique.</p>
+<div class="demo-steps"><div><b>01</b><span>Découvrir le costume</span></div><div><b>02</b><span>Vérifier les repères de taille</span></div><div><b>03</b><span>Ouvrir la fiche officielle du SKU</span></div></div>
+<p class="demo-disclosure">Prototype académique. Synchroniser prix, photo et stock avec la référence officielle avant campagne.</p>
+<a class="cta" href="https://exist-landing-orpin.vercel.app/" target="_blank" rel="noopener">OUVRIR LE PROTOTYPE ↗</a>
+<a class="product-link" href="https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html" target="_blank" rel="noopener">Voir le SKU officiel 10130000202IX ↗</a></div>
+<div class="landing-preview live-preview"><iframe id="landing-live" title="Prototype de landing page EXIST" data-src="https://exist-landing-orpin.vercel.app/" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
+</div>
+<template class="speaker-notes">Faire une démonstration courte : galerie, guide de tailles, puis CTA. Le prototype hébergé est une maquette de campagne, pas une boutique transactionnelle ni une preuve de vente. Les créations utilisées dans le prototype doivent être synchronisées avec le SKU gris chiné 10130000202IX avant diffusion. Ouvrir aussi la fiche officielle pour montrer où les tailles et prix sont vérifiés. L’accès au prototype nécessite une connexion Internet. Le lien officiel est https://www.exist.com.tn/costumes-blazers/6790-costume-complet.html</template>
 </section>
-<section class="slide s-dark" data-title="Fidéliser — cible" data-section="FIDÉLISER" data-duration="50" data-index="15" aria-hidden="true">
+<section class="slide s-goal" data-title="Objectif de fidélisation" data-section="FIDÉLISER" data-duration="70" data-index="10" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>FIDÉLISER / 02 — CIBLE</div>
-<div class="split"><div><h1 class="big">Le Yassine<br><em>après l’événement.</em></h1><p class="lead">Il possède son costume. Notre rôle est de lui apporter de la valeur après l’achat et de l’aider à le porter autrement.</p><blockquote>« Je veux conserver mon costume en bon état et le réutiliser avec style. »</blockquote></div><div class="care-preview tilt"><img src="assets/fideliser-accessoires.png" class="zoomable" data-caption="Publication de recommandations complémentaires" alt="Publication EXIST accessoires"/></div></div>
-</div><template class="speaker-notes">Insister sur la cible de fidélisation : des acheteurs réels et consentants, non des simples abonnés. Ne pas promettre un nouveau costume immédiatement ; privilégier conseil, accompagnement et accessoires.</template>
+<div class="eyebrow"><span></span>FIDÉLISER / COHORTE ISSUE DES ACHATS</div>
+<h1 class="big small-big">La fidélisation part d’un client réel</h1>
+<div class="retention-layout">
+<div class="retention-path"><div><b>120</b><span>clics fiche produit</span></div><i>×</i><div><b>20 %</b><span>achat supposé</span></div><i>=</i><div><b>24</b><span>commandes confirmées visées</span></div></div>
+<div class="retention-path second"><div><b>24</b><span>acheteurs confirmés</span></div><i>×</i><div><b>75 %</b><span>opt-in CRM supposé</span></div><i>=</i><div><b>18</b><span>contacts consentants</span></div><i>→</i><div><b>3</b><span>achats accessoires visés à J+60</span></div></div>
+</div>
+<div class="retention-warning"><b>Objectif conditionnel</b><span>Obtenir 3 achats complémentaires confirmés parmi 18 clients consentants. Les taux 20 % et 75 % sont des hypothèses ; l’objectif exige l’accès aux ventes et au CRM d’EXIST.</span></div>
+<p class="source-line">Sans données de vente, lancer un pilote CRM distinct sur une cohorte EXIST existante et consentante.</p>
+</div>
+<template class="speaker-notes">Le scénario relie les étapes : 120 clics sortants, puis 24 achats confirmés si 20 % achètent ; parmi eux, 18 consentiraient au CRM si le taux d’opt-in atteint 75 %. À J+60, viser trois commandes accessoires. Ces taux ne sont pas des références de marché ni des résultats EXIST. L’objectif doit être recalibré après pilote et dépend de l’accès aux commandes e-commerce ou en boutique, à une identification fiable des clients et à leur consentement. Sans ces conditions, utiliser séparément un groupe existant d’acheteurs consentants et ne pas l’attribuer à la campagne.</template>
 </section>
-<section class="slide s-dark" data-title="Fidéliser — leviers" data-section="FIDÉLISER" data-duration="55" data-index="16" aria-hidden="true">
+<section class="slide s-journey" data-title="Scénario CRM après achat" data-section="FIDÉLISER" data-duration="100" data-index="11" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>FIDÉLISER / 03 — LEVIERS ET JUSTIFICATION</div>
-<h1 class="big small-big">Une relation <em>qui dure.</em></h1>
-<div class="lever-grid"><div class="lever-card tilt"><span class="lever-icon">✉</span><h3>Email post-achat</h3><p>Remercier et partager conseils et recommandations.</p><small><b>Pourquoi :</b> Relation personnalisée après le premier achat.</small></div><div class="lever-card tilt"><span class="lever-icon">▤</span><h3>Carrousel d’entretien</h3><p>Donner des gestes pour préserver le costume.</p><small><b>Pourquoi :</b> Valeur utile, non exclusivement promotionnelle.</small></div><div class="lever-card tilt"><span class="lever-icon">◇</span><h3>Cross-selling</h3><p>Proposer chemises, cravates et chaussures.</p><small><b>Pourquoi :</b> Compléter plutôt que remplacer le costume.</small></div><div class="lever-card tilt"><span class="lever-icon">♧</span><h3>Carte de fidélité EXIST</h3><p>Faire connaître le programme EXIST déjà existant.</p><small><b>Pourquoi :</b> Fidéliser sans inventer un club non officiel.</small></div></div>
-<div class="source-line">Modalités de la carte : à revalider sur exist.com.tn avant la soutenance.</div>
-</div><template class="speaker-notes">Levier email : personnalisation et suivi. Carrousel : expertise et valeur. Cross-selling : réachat adapté à un vêtement occasionnel. Carte de fidélité : programme de la marque, pas création du groupe. Aucun email n’a été envoyé aux clients.</template>
+<div class="eyebrow"><span></span>FIDÉLISER / SÉQUENCE APRÈS ACHAT</div>
+<h1 class="big small-big">Un message utile à chaque étape</h1>
+<div class="crm-timeline">
+<div class="crm-step"><small>J+0</small><h2>Remercier</h2><p>Confirmer la relation et rappeler les informations de commande.</p><b>Audience : acheteur confirmé</b></div>
+<div class="crm-step"><small>J+7</small><h2>Entretenir</h2><p>Partager les conseils de rangement et de soin du costume.</p><b>KPI : lecture et satisfaction</b></div>
+<div class="crm-step"><small>J+15</small><h2>Écouter</h2><p>Demander un retour sur la coupe, la qualité et l’expérience.</p><b>KPI : réponses reçues</b></div>
+<div class="crm-step"><small>J+30</small><h2>Compléter le look</h2><p>Proposer une chemise, une cravate ou des chaussures adaptées.</p><b>KPI : commandes accessoires</b></div>
+<div class="crm-step"><small>J+60</small><h2>Réactiver</h2><p>Rappeler les avantages du programme EXIST si ses conditions sont confirmées.</p><b>KPI : achats et activité CRM</b></div>
+</div>
+<div class="crm-rule">Envoi réservé aux clients dont l’achat est confirmé et qui ont accepté les communications. Prévoir désinscription et arrêt des messages après refus.</div>
+</div>
+<template class="speaker-notes">Présenter la séquence comme un scénario opérationnel. J+0 remercie ; J+7 apporte un conseil d’entretien ; J+15 recueille un avis ; J+30 propose des accessoires ; J+60 réactive avec le programme de fidélité existant, à vérifier auprès d’EXIST. Un clic sur un email mesure l’engagement, pas la fidélité. Les achats complémentaires et le réachat doivent venir des données de vente. Envois aux seuls acheteurs identifiés avec consentement CRM, avec mécanisme de désinscription.</template>
 </section>
-<section class="slide s-assets" data-title="Fidéliser — contenus créés" data-section="FIDÉLISER" data-duration="80" data-index="17" aria-hidden="true">
+<section class="slide s-assets" data-title="Contenus CRM dans le parcours" data-section="FIDÉLISER" data-duration="70" data-index="12" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>FIDÉLISER / 04 — CONTENUS CRÉÉS</div>
-<h1 class="big small-big">Après l’achat, <em>on reste présent.</em></h1>
-<div class="assets-retain"><div class="email-visual"><img src="assets/fideliser-email.png" class="zoomable" data-caption="Aperçu de l’email HTML post-achat" alt="Email post achat EXIST"/><span>EMAIL POST-ACHAT</span></div><div class="retain-visual"><img src="assets/fideliser-carrousel.png" class="zoomable" data-caption="Carrousel conseils d’entretien" alt="Carrousel conseils d’entretien"/><span>CONSEILS D’ENTRETIEN</span></div><div class="retain-visual"><img src="assets/fideliser-accessoires.png" class="zoomable" data-caption="Post Complétez votre look" alt="Post accessoires EXIST"/><span>ACCESSOIRES</span></div><div class="retain-visual"><img src="assets/fideliser-carte.png" class="zoomable" data-caption="Post Carte de fidélité EXIST" alt="Post carte de fidélité EXIST"/><span>CARTE DE FIDÉLITÉ</span></div></div>
-</div><template class="speaker-notes">Montrer les créations réelles : email HTML, couverture carrousel entretien, publication complétez votre look et carte de fidélité. Expliquer que nous avons créé les maquettes, pas mené une campagne sur une vraie base clients.</template>
+<div class="eyebrow"><span></span>FIDÉLISER / MAQUETTES CRÉÉES</div>
+<h1 class="big small-big">Quatre contenus, quatre moments</h1>
+<div class="retention-assets-grid">
+<figure><img src="assets/fideliser-email.png" class="zoomable" data-caption="Maquette de courriel après achat" alt="Maquette d’email de remerciement et de conseils"/><figcaption><b>J+0 · Email</b><span>Remerciement et conseils</span></figcaption></figure>
+<figure><img src="assets/fideliser-carrousel.png" class="zoomable" data-caption="Conseils d’entretien" alt="Création de conseils d’entretien du costume"/><figcaption><b>J+7 · Entretien</b><span>Préserver et réutiliser le costume</span></figcaption></figure>
+<figure><img src="assets/fideliser-accessoires.png" class="zoomable" data-caption="Recommandations d’accessoires" alt="Publication de recommandations d’accessoires"/><figcaption><b>J+30 · Accessoires</b><span>Compléter le look</span></figcaption></figure>
+<figure><img src="assets/fideliser-carte.png" class="zoomable" data-caption="Carte de fidélité EXIST" alt="Présentation de la carte de fidélité EXIST"/><figcaption><b>J+60 · Fidélité</b><span>Programme existant à confirmer</span></figcaption></figure>
+</div>
+<p class="asset-disclosure">Maquettes uniquement · aucun message envoyé et aucune vente complémentaire observée.</p>
+</div>
+<template class="speaker-notes">Montrer chaque maquette au moment correspondant dans le scénario. L’email, le carrousel d’entretien et les publications d’accessoires et de fidélité sont des contenus créés pour la présentation. Aucun message n’a été envoyé et aucune vente attribuée à ces maquettes n’est revendiquée. Le programme de fidélité appartient à EXIST ; revérifier les conditions affichées avant la soutenance.</template>
 </section>
-<section class="slide s-kpi" data-title="Tableau de bord &amp; calendrier" data-section="SYNTHÈSE" data-duration="65" data-index="18" aria-hidden="true">
+<section class="slide s-kpi" data-title="Pilotage, budget et optimisation" data-section="PILOTAGE" data-duration="110" data-index="13" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="eyebrow"><span></span>SYNTHÈSE / INDICATEURS ET CALENDRIER</div>
-<h1 class="big small-big">Les chiffres <em>qui comptent.</em></h1>
-<div class="kpi-layout"><div class="kpi-table"><div class="kpi-row title"><span>ÉTAPE</span><span>INDICATEUR</span><span>CIBLE</span></div>
-<div class="kpi-row"><b>ATTIRER</b><span>Impressions · Sessions</span><strong>40 000 · 1 200</strong></div>
-<div class="kpi-row"><b>CONVERTIR</b><span>Clics marchands · Guides</span><strong>120 · 180</strong></div>
-<div class="kpi-row"><b>FIDÉLISER</b><span>Clics accessoires · Carte</span><strong>25 · 10</strong></div>
-<div class="measurement">Meta Business Suite · Google Analytics 4 · UTM · CRM (si autorisé)</div></div><div class="timeline"><div class="time-head"><span>DÉC 2026</span><span>JAN 2027</span><span>FÉV 2027</span></div>
-<div class="time-row"><b>Attirer</b><div><i style="width:33%"></i></div></div><div class="time-row"><b>Convertir</b><div><i style="width:67%"></i></div></div><div class="time-row"><b>Fidéliser</b><div><i style="left:33%;width:67%"></i></div></div><p>Les campagnes peuvent se chevaucher. Les objectifs sont prévisionnels et non des résultats.</p></div></div>
-</div><template class="speaker-notes">Récapituler les métriques et les périodes. Les chiffres ne sont pas de vraies données d’EXIST. Expliquez comment les mesurer : Meta pour l’affichage, GA4 pour les actions sur la landing, CRM pour les communications consenties. La vente n’est pas démontrée par un clic.</template>
+<div class="eyebrow"><span></span>PILOTAGE / CALENDRIER ET DÉCISIONS</div>
+<h1 class="big small-big">Le tableau de bord déclenche une action</h1>
+<div class="ops-table">
+<div class="ops-row ops-head"><span>Quand</span><span>Action et responsable</span><span>KPI · source</span><span>Décision</span></div>
+<div class="ops-row"><b>J1–J7</b><span>Tester 2 créations · équipe contenu + média · 80 TND</span><span>CTR, CPM, coût/session · Meta + GA4</span><span>Comparer après au moins 5 000 impressions par création.</span></div>
+<div class="ops-row"><b>J8–J30</b><span>Amplifier l’angle retenu · équipe média · jusqu’à 240 TND</span><span>Sessions attribuées · GA4/UTM</span><span>Amplifier si coût/session ≤ 0,27 TND ; sinon retravailler la création.</span></div>
+<div class="ops-row"><b>J1–J30</b><span>Améliorer page et guide · équipe web + analytics</span><span>Guide ouvert, clic produit · GA4</span><span>Si l’intention reste faible, revoir prix visible, guide et CTA.</span></div>
+<div class="ops-row"><b>J+0–J+60</b><span>Suivre commandes et messages consentis · équipe EXIST/CRM</span><span>Ventes confirmées, opt-in, achats accessoires · CRM</span><span>Recalibrer les objectifs avec les vrais acheteurs.</span></div>
+</div>
+<div class="ops-footer"><span><b>Budget média : 320 TND</b> · production et temps équipe exclus</span><span>UTM + GA4 · Meta Ads · commandes EXIST · CRM consenti</span></div>
+</div>
+<template class="speaker-notes">Le pilote se déroule sur 30 jours relatifs. L’équipe contenu adapte les maquettes au SKU ; l’équipe média répartit les 80 TND du test ; l’analytique contrôle les UTM et événements GA4 ; l’interlocuteur EXIST confirme stock, ventes et CRM. Après 5 000 impressions par création, comparer le coût par session. Si aucune version ne respecte le plafond prévisionnel de 0,27 TND, modifier l’accroche ou la destination avant de débloquer les 240 TND. Sur la page, observer l’ouverture du guide et le clic sortant. Les étapes CRM ne démarrent qu’après confirmation des achats et consentement. Sources de mesure : Meta Ads, GA4, système de commande EXIST et CRM.</template>
 </section>
-<section class="slide s-final" data-title="Conclusion" data-section="CONCLUSION" data-duration="35" data-index="19" aria-hidden="true">
+<section class="slide s-final" data-title="Impact commercial attendu" data-section="CONCLUSION" data-duration="70" data-index="14" aria-hidden="true">
 <div class="section-glint"></div><div class="slide-content">
-<div class="closing-bg" style="background-image:linear-gradient(100deg,rgba(6,6,8,.96),rgba(6,6,8,.8) 40%,rgba(6,6,8,.28)),url('assets/closing-campaign.webp')"></div>
-<div class="final-center"><div class="eyebrow"><span></span>CONCLUSION</div>
-<h1 class="final-big">UN COSTUME.<br><em>TROIS RAISONS<br>DE REVENIR.</em></h1>
-<div class="tags ending"><span class="pill ">ATTIRER</span><span class="pill ">CONVERTIR</span><span class="pill ">FIDÉLISER</span></div><p>Une stratégie construite à partir de <b>Yassine</b>, de ses besoins et de contenus concrets.</p>
-<div class="final-footer">Merci pour votre attention. <span>Questions ?</span></div></div>
-</div><template class="speaker-notes">Conclure : toutes les décisions découlent de la carte d’empathie et chaque objectif s’appuie sur un contenu concret. Mentionner la limite académique de la campagne avant les questions du cours. Tous les membres doivent participer.</template>
+<div class="closing-bg" style="background-image:linear-gradient(100deg,rgba(6,6,8,.96),rgba(6,6,8,.84) 52%,rgba(6,6,8,.28)),url('assets/closing-campaign.webp')"></div>
+<div class="final-center"><div class="eyebrow"><span></span>SCÉNARIO PRÉVISIONNEL · NON OBSERVÉ</div>
+<h1 class="final-big">UNE RÉFÉRENCE.<br><em>UN PARCOURS<br>JUSQU’À L’ACHAT.</em></h1>
+<div class="expected-flow"><div><b>40 000</b><span>impressions</span></div><div><b>1 200</b><span>sessions</span></div><div><b>120</b><span>clics produit</span></div><div><b>24</b><span>commandes visées</span></div><div><b>18</b><span>contacts consentis</span></div><div><b>3</b><span>achats accessoires</span></div></div>
+<p class="final-qualification">Scénario illustratif : achat à 20 % des clics produit, consentement CRM de 75 %, 3 ventes accessoires à J+60. À valider par un pilote.</p>
+<div class="final-footer">Avant diffusion : revérifier stock et prix · synchroniser les visuels · activer le suivi des ventes et du consentement.</div>
+</div></div>
+<template class="speaker-notes">Conclure sur la logique commerciale : la campagne part d’un produit précis, mesure l’intention, puis relie les achats confirmés aux communications consenties. Le scénario de 24 commandes, 18 contacts CRM et trois ventes accessoires est une prévision illustrative calculée à partir d’hypothèses, pas un résultat. Avant lancement, confirmer à nouveau prix et tailles, synchroniser les créations avec la photo et le produit réels, installer les événements de mesure et définir l’accès d’EXIST aux données de vente et de consentement.</template>
 </section>
 <div class="brand-head"><img class="brand-logo" src="assets/logo-exist-blanc.png" alt="EXIST, logo officiel fourni" /><div class="brand-right"><b>/</b> <span id="brand-section">INTRODUCTION</span> &nbsp;·&nbsp; PROJET ACADÉMIQUE</div></div>
-<div class="deck-footer"><span id="active-title">Ouverture</span><div class="footer-line"><div class="footer-fill" id="fill"></div></div><span class="counter"><span id="current">01</span> / <span id="total">20</span></span></div>
+<div class="deck-footer"><span id="active-title">Le grand jour commence avant</span><div class="footer-line"><div class="footer-fill" id="fill"></div></div><span class="counter"><span id="current">01</span> / <span id="total">15</span></span></div>
 <div class="control-area"><button id="prev" title="Diapositive précédente (←)" aria-label="Précédent">‹</button><button id="next" title="Diapositive suivante (→)" aria-label="Suivant">›</button><button id="menu-button" title="Sommaire (M)" aria-label="Sommaire">☷</button><button id="note-button" title="Notes (N)" aria-label="Notes">✎</button><button id="full-button" title="Plein écran (F)" aria-label="Plein écran">⤢</button></div>
 <aside class="notes-panel"><button class="notes-close">Fermer ×</button><h3 id="note-title">Notes</h3><p id="note-text"></p></aside>
-<div class="overlay" role="dialog" aria-label="Sommaire de la présentation"><div class="menu-inner"><h2>Toutes les diapositives</h2><div class="menu-grid"><button class="menu-slide" type="button" data-goto="0"><span>01</span><span>Ouverture</span><small>INTRODUCTION</small></button>
-<button class="menu-slide" type="button" data-goto="1"><span>02</span><span>L’entreprise</span><small>CONTEXTE</small></button>
-<button class="menu-slide" type="button" data-goto="2"><span>03</span><span>Le produit</span><small>CONTEXTE</small></button>
-<button class="menu-slide" type="button" data-goto="3"><span>04</span><span>Notre persona : Yassine</span><small>CONTEXTE</small></button>
-<button class="menu-slide" type="button" data-goto="4"><span>05</span><span>Carte d’empathie</span><small>CONTEXTE</small></button>
-<button class="menu-slide" type="button" data-goto="5"><span>06</span><span>Le parcours client</span><small>STRATÉGIE</small></button>
-<button class="menu-slide" type="button" data-goto="6"><span>07</span><span>Attirer — objectif SMART</span><small>ATTIRER</small></button>
-<button class="menu-slide" type="button" data-goto="7"><span>08</span><span>Attirer — cible</span><small>ATTIRER</small></button>
-<button class="menu-slide" type="button" data-goto="8"><span>09</span><span>Attirer — leviers</span><small>ATTIRER</small></button>
-<button class="menu-slide" type="button" data-goto="9"><span>10</span><span>Attirer — contenus créés</span><small>ATTIRER</small></button>
-<button class="menu-slide" type="button" data-goto="10"><span>11</span><span>Convertir — objectif SMART</span><small>CONVERTIR</small></button>
-<button class="menu-slide" type="button" data-goto="11"><span>12</span><span>Convertir — cible</span><small>CONVERTIR</small></button>
-<button class="menu-slide" type="button" data-goto="12"><span>13</span><span>Convertir — leviers</span><small>CONVERTIR</small></button>
-<button class="menu-slide" type="button" data-goto="13"><span>14</span><span>Convertir — contenu créé</span><small>CONVERTIR</small></button>
-<button class="menu-slide" type="button" data-goto="14"><span>15</span><span>Fidéliser — objectif SMART</span><small>FIDÉLISER</small></button>
-<button class="menu-slide" type="button" data-goto="15"><span>16</span><span>Fidéliser — cible</span><small>FIDÉLISER</small></button>
-<button class="menu-slide" type="button" data-goto="16"><span>17</span><span>Fidéliser — leviers</span><small>FIDÉLISER</small></button>
-<button class="menu-slide" type="button" data-goto="17"><span>18</span><span>Fidéliser — contenus créés</span><small>FIDÉLISER</small></button>
-<button class="menu-slide" type="button" data-goto="18"><span>19</span><span>Tableau de bord &amp; calendrier</span><small>SYNTHÈSE</small></button>
-<button class="menu-slide" type="button" data-goto="19"><span>20</span><span>Conclusion</span><small>CONCLUSION</small></button></div><p style="font-size:1cqw;color:#d3b7bf">← → navigation · F plein écran · N notes · M sommaire · clic sur les images pour agrandir · <span id="total-time">19 min</span></p></div><button class="overlay-close">Fermer ×</button></div>
+<div class="overlay" role="dialog" aria-label="Sommaire de la présentation"><div class="menu-inner"><h2>Toutes les diapositives</h2><div class="menu-grid"><button class="menu-slide" type="button" data-goto="0"><span>01</span><span>Le grand jour commence avant</span><small>CAMPAGNE</small></button>
+<button class="menu-slide" type="button" data-goto="1"><span>02</span><span>Diagnostic digital et benchmark</span><small>DIAGNOSTIC</small></button>
+<button class="menu-slide" type="button" data-goto="2"><span>03</span><span>Produit et proposition de valeur</span><small>OFFRE</small></button>
+<button class="menu-slide" type="button" data-goto="3"><span>04</span><span>Insight et parcours client</span><small>PARCOURS</small></button>
+<button class="menu-slide" type="button" data-goto="4"><span>05</span><span>Objectif d’acquisition et prévision</span><small>ATTIRER</small></button>
+<button class="menu-slide" type="button" data-goto="5"><span>06</span><span>Plan d’acquisition</span><small>ATTIRER</small></button>
+<button class="menu-slide" type="button" data-goto="6"><span>07</span><span>Créations publicitaires à tester</span><small>ATTIRER</small></button>
+<button class="menu-slide" type="button" data-goto="7"><span>08</span><span>Objectif de conversion</span><small>CONVERTIR</small></button>
+<button class="menu-slide" type="button" data-goto="8"><span>09</span><span>Freins d’achat et réponses</span><small>CONVERTIR</small></button>
+<button class="menu-slide" type="button" data-goto="9"><span>10</span><span>Démonstration du parcours landing page</span><small>CONVERTIR</small></button>
+<button class="menu-slide" type="button" data-goto="10"><span>11</span><span>Objectif de fidélisation</span><small>FIDÉLISER</small></button>
+<button class="menu-slide" type="button" data-goto="11"><span>12</span><span>Scénario CRM après achat</span><small>FIDÉLISER</small></button>
+<button class="menu-slide" type="button" data-goto="12"><span>13</span><span>Contenus CRM dans le parcours</span><small>FIDÉLISER</small></button>
+<button class="menu-slide" type="button" data-goto="13"><span>14</span><span>Pilotage, budget et optimisation</span><small>PILOTAGE</small></button>
+<button class="menu-slide" type="button" data-goto="14"><span>15</span><span>Impact commercial attendu</span><small>CONCLUSION</small></button></div><p style="font-size:1cqw;color:#d3b7bf">← → navigation · F plein écran · N notes · M sommaire · clic sur les images pour agrandir · <span id="total-time">20 min</span></p></div><button class="overlay-close">Fermer ×</button></div>
 </main></div>
 <div class="zoom-overlay" role="dialog" aria-label="Agrandissement d’image"><button id="zoom-close">Fermer ×</button><img id="zoom-img" alt="Agrandissement"/><span id="zoom-caption"></span></div>
 <script>
@@ -232,8 +395,8 @@
  function stage(i,dir=1){if(i<0||i>=total||i===index||busy)return;const old=slides[index],next=slides[i];busy=true;
  if(window.gsap&&!reduce){gsap.killTweensOf([old,next]);next.classList.add('active');next.setAttribute('aria-hidden','false');gsap.set(next,{autoAlpha:0,xPercent:dir*9,rotationY:dir*5,scale:.97});gsap.to(old,{duration:.52,autoAlpha:0,xPercent:-dir*6,rotationY:-dir*4,scale:.97,ease:'power3.inOut',onComplete:()=>{old.classList.remove('active');old.classList.toggle('prev',i>index);old.setAttribute('aria-hidden','true');gsap.set(old,{clearProps:'all'});}});gsap.to(next,{duration:.65,autoAlpha:1,xPercent:0,rotationY:0,scale:1,ease:'power3.out',onComplete:()=>{gsap.set(next,{clearProps:'all'});busy=false;animateContents(next);}})}else{old.classList.remove('active');old.setAttribute('aria-hidden','true');next.classList.add('active');next.setAttribute('aria-hidden','false');setTimeout(()=>{busy=false},240)}
  index=i;setHud();setNotes();history.replaceState(null,'',`#slide-${String(i+1).padStart(2,'0')}`);}
- function animateContents(s){if(!window.gsap||reduce)return;const el=s.querySelectorAll('.eyebrow,h1,.lead,.metric,.lever-card,.journey-card,.social-phone,.retain-visual,.email-visual');gsap.fromTo(el,{y:18,opacity:0},{y:0,opacity:1,duration:.58,ease:'power2.out',stagger:.055,clearProps:'all'});}
- function setHud(){if(index===13){const frame=q('#landing-live');if(!frame.src)frame.src=frame.dataset.src;}q('#current').textContent=String(index+1).padStart(2,'0');q('#total').textContent=String(total).padStart(2,'0');q('#fill').style.width=(100*(index+1)/total)+'%';q('#active-title').textContent=slides[index].dataset.title;q('#prev').disabled=index===0;q('#next').disabled=index===total-1;const light=slides[index].classList.contains('s-light');q('.screen').classList.toggle('light',light);q('.brand-logo').src=light?'assets/logo-exist-original.png':'assets/logo-exist-blanc.png';q('#brand-section').innerHTML='<b>/</b> '+slides[index].dataset.section;}
+ function animateContents(s){if(!window.gsap||reduce)return;const el=s.querySelectorAll('.eyebrow,h1,.lead,.metric,.lever-card,.journey-card,.social-phone,.retain-visual,.email-visual,.benchmark-column,.journey-stage,.forecast-math>div,.creative-figure,.ops-row');gsap.fromTo(el,{y:18,opacity:0},{y:0,opacity:1,duration:.58,ease:'power2.out',stagger:.055,clearProps:'all'});}
+ function setHud(){if(index===9){const frame=q('#landing-live');if(!frame.src)frame.src=frame.dataset.src;}q('#current').textContent=String(index+1).padStart(2,'0');q('#total').textContent=String(total).padStart(2,'0');q('#fill').style.width=(100*(index+1)/total)+'%';q('#active-title').textContent=slides[index].dataset.title;q('#prev').disabled=index===0;q('#next').disabled=index===total-1;const light=slides[index].classList.contains('s-light');q('.screen').classList.toggle('light',light);q('.brand-logo').src=light?'assets/logo-exist-original.png':'assets/logo-exist-blanc.png';q('#brand-section').innerHTML='<b>/</b> '+slides[index].dataset.section;}
  function setNotes(){q('#note-title').textContent=`${String(index+1).padStart(2,'0')} · ${slides[index].dataset.title}`;q('#note-text').textContent=slides[index].querySelector('.speaker-notes').content.textContent}
  function toggleNotes(v){withNotes=typeof v==='boolean'?v:!withNotes;notes.classList.toggle('open',withNotes);q('#note-button').setAttribute('aria-pressed',String(withNotes));}
  function toggleMenu(v){menu.classList.toggle('open',v===undefined?!menu.classList.contains('open'):v)}
